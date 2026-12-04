@@ -4,7 +4,7 @@
 
 This project explores fundamental image enhancement techniques used in computer vision and digital image processing. The goal was to improve image visibility, contrast, and feature representation through intensity transformations and histogram-based enhancement methods.
 
-Using MATLAB, logarithmic transformation, power-law (gamma) transformation, and histogram equalization were implemented and evaluated on grayscale images. The project analyzes how these techniques modify pixel intensity distributions and improve the visual quality of images with poor contrast or limited dynamic range.
+Using MATLAB, logarithmic transformation, power-law (gamma) transformation, and histogram equalization were implemented and evaluated on grayscale images. The project analyzes how these techniques modify pixel intensity distributions and improve the visual quality of images with poor contrast or limited dynamic range
 
 This work was completed as part of **CS 7367 – Machine Vision** at **Kennesaw State University**.
 
