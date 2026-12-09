@@ -12,7 +12,7 @@ This work was completed as part of **CS 7367 – Machine Vision** at **Kennesaw 
 
 ## Project Objectives
 
-* Implement logarithmic intensity transformation.
+* Implement logarithmic intensity transformation
 * Implement power-law (gamma) transformation.
 * Compare the behavior of log and power-law enhancement methods.
 * Apply histogram equalization to low-contrast grayscale images.
