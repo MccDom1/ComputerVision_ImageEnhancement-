@@ -10,7 +10,7 @@ This work was completed as part of **CS 7367 – Machine Vision** at **Kennesaw 
 
 ---
 
-## Project Objectives
+## Project Objective
 
 * Implement logarithmic intensity transformation.
 * Implement power-law (gamma) transformation.
