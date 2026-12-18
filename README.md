@@ -29,7 +29,7 @@ This work was completed as part of **CS 7367 – Machine Vision** at **Kennesaw 
 * Computer Vision Fundamentals
 * Digital Image Processing
 * Histogram Analysis
-* Statistical Image Analysis
+* Statistical Image Analysi
 
 ---
 
