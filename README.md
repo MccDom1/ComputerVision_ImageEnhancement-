@@ -25,7 +25,7 @@ This work was completed as part of **CS 7367 – Machine Vision** at **Kennesaw 
 ## Technologies Used
 
 * MATLAB R2026a
-* Image Processing Toolbox
+* Image Processing Toolbo
 * Computer Vision Fundamentals
 * Digital Image Processing
 * Histogram Analysis
