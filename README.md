@@ -26,7 +26,7 @@ This work was completed as part of **CS 7367 – Machine Vision** at **Kennesaw 
 
 * MATLAB R2026a
 * Image Processing Toolbox
-* Computer Vision Fundamentals
+* Computer Vision Fundamental
 * Digital Image Processing
 * Histogram Analysis
 * Statistical Image Analysis
